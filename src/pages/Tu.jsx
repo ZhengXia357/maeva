@@ -101,7 +101,7 @@ export default function Tu() {
 
   return (
     <section className="intro-section page-section">
-      <span className="eyebrow">01 — Cosas que me encantan de ti 2.0</span>
+      <span className="eyebrow">Cosas que me encantan de ti 2.0</span>
 
       <h1>¿Sabes qué es lo que más me gusta de ti?</h1>
 

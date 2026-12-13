@@ -203,7 +203,13 @@ a:focus-visible {
   font-size: 19px;
   font-weight: 500;
 
-  transition: .2s ease;
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+  user-select: none;
+
+  transition: background-color 0.2s ease,
+              border-color 0.2s ease,
+              transform 0.1s ease;
 }
 
 .key:hover {
@@ -213,7 +219,16 @@ a:focus-visible {
 
 .key:active {
   background: #e5c4ca;
-  transform: scale(.94);
+  transform: scale(0.94);
+}
+
+.key:focus {
+  outline: none;
+}
+
+.key:focus:not(:focus-visible) {
+  background: #f5e8e8;
+  border-color: #ead5d8;
 }
 
 .delete-key {

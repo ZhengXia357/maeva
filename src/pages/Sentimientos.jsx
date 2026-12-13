@@ -75,7 +75,7 @@ function LetterPhoto({ number, caption, side = "left" }) {
 export default function Sentimientos() {
   return (
     <section className="feelings-section page-section">
-      <span className="eyebrow">03 — DE CORAZÓN</span>
+      <span className="eyebrow">DE CORAZÓN</span>
 
       <div className="letter-card">
         <MailOpen size={30} />
