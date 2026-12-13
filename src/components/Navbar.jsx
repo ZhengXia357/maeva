@@ -9,7 +9,6 @@ export default function Navbar() {
   const links = [
     { name: "Inicio", path: "/" },
     { name: "Tú", path: "/tu" },
-    { name: "Nuestros viajes", path: "/viajes" },
     { name: "Lo que siento", path: "/sentimientos" },
     { name: "Especial", path: "/lluna" },
   ];
