@@ -19,18 +19,15 @@ export default function Home() {
 
           <p>
             No sé muy bien cómo explicar todo lo que significas
-            para mí, así que como buen chino informático he
+            para mí, así que como buen chino informático te he
             hecho una página web.
           </p>
 
-          <Link to="/tu" className="primary-button">
-            Empezar nuestro viaje <Heart size={16} />
-          </Link>
         </div>
 
         <div className="hero-image">
           <img
-            src="/images/beso.png"
+            src={`${import.meta.env.BASE_URL}images/beso.png`}
             alt="Un recuerdo de nosotros"
             className="hero-photo"
           />
@@ -41,35 +38,17 @@ export default function Home() {
       </section>
 
       <section className="intro-section">
-        <span className="eyebrow">UN PEQUEÑO REGALO</span>
-
-        <h2>He preparado algo para ti.</h2>
-
-        <p>
-          No es una web cualquiera. Es un pequeño rincón
-          donde guardar recuerdos, decirte cosas bonitas
-          y recordarte lo mucho que te quiero.
-        </p>
-
-        <Link to="/viajes" className="text-link">
-          Tenemos una historia que recordar <ArrowRight size={16} />
-        </Link>
+        <img
+            src={`${import.meta.env.BASE_URL}images/surfing-stitch.gif`}
+            alt="Un recuerdo de nosotros"
+            className="hero-photo"
+          />
+          <br />
+          <Link to="/tu" className="primary-button">
+            Follow the lideeeeel
+          </Link>
       </section>
 
-      <section className="future-section">
-        <Sparkles size={28} />
-
-        <h2>Y esto solo acaba de empezar...</h2>
-
-        <p>
-          Todavía nos quedan muchísimas cosas por vivir.
-          Y tengo ganas de vivirlas contigo.
-        </p>
-
-        <Link to="/futuro" className="primary-button">
-          Mirar hacia delante ♡
-        </Link>
-      </section>
     </>
   );
 }

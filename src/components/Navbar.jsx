@@ -11,7 +11,7 @@ export default function Navbar() {
     { name: "Tú", path: "/tu" },
     { name: "Nuestros viajes", path: "/viajes" },
     { name: "Lo que siento", path: "/sentimientos" },
-    { name: "Nuestro futuro", path: "/futuro" },
+    { name: "Especial", path: "/lluna" },
   ];
 
   const closeMenu = () => setMenuOpen(false);

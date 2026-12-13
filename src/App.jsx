@@ -21,7 +21,7 @@ import Home from "./pages/Home";
 import Tu from "./pages/Tu";
 import Viajes from "./pages/Viajes";
 import Sentimientos from "./pages/Sentimientos";
-import Futuro from "./pages/Futuro";
+import Lluna from "./pages/Lluna.jsx";
 
 const PASSWORD = "030525";
 
@@ -81,7 +81,7 @@ function LockScreen({ onUnlock }) {
         </span>
 
         <h1>
-          Hola, bonita <span>♡</span>
+          Hola, bonica <span>♡</span>
         </h1>
 
         <p className="lock-description">
@@ -185,7 +185,7 @@ function AnimatedRoutes() {
             <Route path="/tu" element={<Tu />} />
             <Route path="/viajes" element={<Viajes />} />
             <Route path="/sentimientos" element={<Sentimientos />} />
-            <Route path="/futuro" element={<Futuro />} />
+            <Route path="/lluna" element={<Lluna />} />
             <Route path="*" element={<Navigate to="/" replace />} />
           </Route>
         </Routes>

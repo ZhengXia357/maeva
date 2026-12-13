@@ -9,7 +9,7 @@ export default function Sentimientos() {
       <div className="letter-card">
         <MailOpen size={30} />
 
-        <h1>Unas cuantas cosas que quiero decirte.</h1>
+        <h1>Mi corazón abierto a la mitad servido en bandeja de plata para ti, el AMOR de mi vida.</h1>
 
         <p>
           A veces me cuesta encontrar las palabras adecuadas
@@ -44,7 +44,7 @@ export default function Sentimientos() {
           </p>
 
           <p className="letter-signature">
-            Siempre tuyo ♡
+            Tu chinito ♡
           </p>
         </div>
       </div>
